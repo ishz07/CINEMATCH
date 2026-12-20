@@ -1,0 +1,84 @@
+*{
+    color: white;
+}
+
+
+body{
+    background-color: #111827;
+    margin: 7px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid #374151;
+    margin-bottom: 5px;
+}
+
+.nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+#cinematch{
+    color: white;
+    font-weight: bold;
+}
+
+
+#movie-details{
+    position: relative;
+    min-height: 55vh;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 5px;
+}
+
+#movie-details::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 1;
+    
+}
+
+#movie-details > div{
+    position: relative;
+    z-index: 2;
+}
+
+#inner-box{
+    width: 50%;
+}
+
+#title{
+    font-size: xx-large;
+}
+
+#top-cast{
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex-wrap: nowrap;
+    
+}
+
+
+.pic-style{
+    max-width: 100px;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.cast-style{
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.08s ease, background-color 0.15s ease;
+}
