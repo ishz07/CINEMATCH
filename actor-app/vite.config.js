@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   base: '/actor-app/dist/',
   build: {
-    outDir: '../actor-app/dist',
+    outDir: 'dist',
     emptyOutDir: true
   }
 })
