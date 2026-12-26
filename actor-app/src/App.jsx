@@ -16,12 +16,12 @@ function App(){
     }
 
     fetchActor();
-  }, []);
+  }, [id]);
 
   const movies = actor?.movie_credits?.cast ?? [];
 
   function handleClick(movie){
-    if(movie !== null) window.location.href = `http://localhost:8000/movie.html?id=${movie.id}`;
+    if(movie !== null) window.location.href = `/movie.html?id=${movie.id}`;
   }
 
   return (
