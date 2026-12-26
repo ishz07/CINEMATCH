@@ -10,7 +10,7 @@ const castcontainer = document.getElementById('top-cast');
 
 
 function discoverClick(){
-    window.location.href = `http://localhost:8000`;
+    window.location.href = `/`;
 }
 
 
@@ -21,7 +21,7 @@ let bgurl;
 
 const handleClick = (Id) => {
     console.log("HANDLE CLICC EXECUTED");
-    window.location.href = `http://localhost:5173/actor/${Id}`;
+    window.location.href = `/actor/${Id}`;
 }
 
 
